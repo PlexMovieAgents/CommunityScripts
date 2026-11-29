@@ -6,6 +6,11 @@ from PIL import Image, ImageOps, ImageDraw, ImageFont
 # from PIL import 
 import textwrap
 
+try:
+    import HTTP, Prefs, Log, JSON, Locale, String, Agent, MetadataSearchResult, Proxy
+except:
+    pass
+
 # preferences
 preference = Prefs
 DEBUG = preference['debug']
